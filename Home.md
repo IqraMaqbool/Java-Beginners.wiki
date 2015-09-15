@@ -1,4 +1,4 @@
-Q#:1 What is class in java?
+# ### Q#:1 What is class in java?
 ==>  "A class is a group of objects that has common properties. It is a template or blueprint from which                objects are created".
    A class in java can contain:
 
