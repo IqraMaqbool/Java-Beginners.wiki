@@ -1,4 +1,4 @@
-_Q#:1 What is class in java?
+_**Q#:1 What is class in java?**
 
 ==>  "A class is a group of objects that has common properties. It is a template or blueprint from which                objects are created".
    A class in java can contain:
@@ -16,7 +16,7 @@ _Q#:1 What is class in java?
          method;  
 }  
 
-_Q#:1 What is Object in java?
+_**Q#:1 What is Object in java?**
 
 "An entity that has state and behavior is known as an object e.g. chair, bike, marker, pen, table, car etc. It can be physical or logical (tengible and intengible). The example of integible object is banking system".
 
@@ -29,7 +29,7 @@ identity:  Object identity is typically implemented via a unique ID. The value o
 For Example: Pen is an object. Its name is Reynolds, color is white etc. known as its state. It is used to write, so writing is its behavior.
 Object is an instance of a class. Class is a template or blueprint from which objects are created. So object is the instance(result) of a class.
 
-_Q#:3 Different Between Object and class in java?_
+_**Q#:3 Different Between Object and class in java?_**
 
 Different Between Object and class:
 1)	Object is an instance of a class., however	
@@ -62,7 +62,7 @@ class Student{
   System.out.println(s.name);  
  }  
 }
-_Q#:4   What is primitive data type in java?_
+_**Q#:4   What is primitive data type in java?_**
 ==>"The Java programming language is statically-typed, which means that all variables must first be declared before they can be used" .
 int gear = 1;
 
@@ -93,9 +93,9 @@ double		8 byte
 
 **Double**:The double data type is a double-precision 64-bit IEEE 754 floating point. Its range of values is beyond the scope of this discussion, but is specified in the Floating-Point Types, Formats, and Values section of the Java Language Specification. 
 
-Boolean: The boolean data type has only two possible values: true and false. Use this data type for simple flags that track true/false conditions. 
+**Boolean**: The boolean data type has only two possible values: true and false. Use this data type for simple flags that track true/false conditions. 
 
-Char: The char data type is a single 16-bit Unicode character. It has a minimum value of '\u0000' (or 0) and a maximum value of '\uffff' (or 65,535 inclusive).
+**Char**: The char data type is a single 16-bit Unicode character. It has a minimum value of '\u0000' (or 0) and a maximum value of '\uffff' (or 65,535 inclusive).
 
 
 **Q#:5What is Non primitive Data type in java?**
