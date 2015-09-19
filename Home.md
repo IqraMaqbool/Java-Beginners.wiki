@@ -17,7 +17,8 @@ _**Q#:1 What is class in java?**
 
 _**Q#:1 What is Object in java?**
 
-"An entity that has state and behavior is known as an object e.g. chair, bike, marker, pen, table, car etc. It can be physical or logical (tengible and intengible). The example of integible object is banking system".
+
+==>"An entity that has state and behavior is known as an object e.g. chair, bike, marker, pen, table, car etc. It can be physical or logical (tengible and intengible). The example of integible object is banking system".
 
 An object has three characteristics:
 
@@ -30,7 +31,8 @@ Object is an instance of a class. Class is a template or blueprint from which ob
 
 _**Q#:3 Different Between Object and class in java?_**
 
-Different Between Object and class:
+
+==> Different Between Object and class:
 1)	Object is an instance of a class., however	
 Class is a blueprint or template from which objects are created.
 2)Object is a real world entity such as pen, laptop, mobile, bed, keyboard, mouse, chair etc,
@@ -70,7 +72,8 @@ class Student{
 
 }
 
-_**Q#:4   What is primitive data type in java?_**
+Q#:4   What is primitive data type in java?
+
 ==>"The Java programming language is statically-typed, which means that all variables must first be declared before they can be used" .
 int gear = 1;
 
@@ -108,7 +111,8 @@ pirmitive type are 8 in java:
 **Char**: The char data type is a single 16-bit Unicode character. It has a minimum value of '\u0000' (or 0) and a maximum value of '\uffff' (or 65,535 inclusive).
 
 
-**Q#:5What is Non primitive Data type in java?**
+Q#:5What is Non primitive Data type in java?
+
 
 ==>Non-primitive data types are not defined by the programming language, but are instead created by the programmer. They are sometimes called "reference variables," or "object references," since they reference a memory location, which stores the data. In the Java programming language, non-primitive data types are simply called "objects" because they are created, rather than predefined. While an object may contain any type of data, the information referenced by the object may still be stored as a primitive data type.
 Non primitive data types are any instantiable class as well as arrays. 
@@ -121,7 +125,8 @@ The reference types are:
 *     array types
 
 
-**Q#:6 Different between primitive and Non primitive Data type in java?**
+Q#:6 Different between primitive and Non primitive Data type in java?
+
 
 ==>1)Primitive types or basic types: byte, short, int, long, float, double, char, boolean
 These are defined by the language utility and memory gets allocated for variables of these basic types at the time of their declaration itself.
