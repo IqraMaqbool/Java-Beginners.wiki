@@ -51,16 +51,25 @@ There is only one way to define class in java using class keyword.
 Example:
 ==>In this example, we have created a Student class that have two data members id and name. We are creating the object of the Student class by new keyword and printing the objects value.
 
-class Student{  
- int id;   //data member (also instance variable)  
- String name;    //data member(also instance variable)  
+class Student{
   
-  public static void main(String args[]){  
-  Student s =new Student();     //creating an object of Student  **
+ int id;   //data member (also instance variable)
+  
+ String name;    //data member(also instance variable)
+  
+  
+  public static void main(String args[]){ 
+ 
+  Student s =new Student();     //creating an object of Student  
+
   System.out.println(s.id);  
-  System.out.println(s.name);  
+
+  System.out.println(s.name); 
+ 
  }  
+
 }
+
 _**Q#:4   What is primitive data type in java?_**
 ==>"The Java programming language is statically-typed, which means that all variables must first be declared before they can be used" .
 int gear = 1;
@@ -71,15 +80,17 @@ and reference type refer to object.
 
 pirmitive type are 8 in java:
  
-Data Type       Default Size
-Boolean         1 byte
-char   	        2 byte
-byte		1 byte
-short		2 byte
-int		4 byte
-long		8 byte
-float		4 byte
-double		8 byte
+* Data Type      Default Size
+* Boolean       1 byte
+* char          2 byte
+* byte		1 byte
+* short		2 byte
+* int		4 byte
+* long		8 byte
+* float		4 byte
+* double        8 byte
+
+
 **Byte**: The byte data type is an 8-bit signed two's complement integer. It has a minimum value of -128 and a maximum value of 127 (inclusive). The byte data type can be useful for saving memory in large arrays, where the memory savings actually matters. 
 
 **Short**: The short data type is a 16-bit signed two's complement integer. It has a minimum value of -32,768 and a maximum value of 32,767 (inclusive).
