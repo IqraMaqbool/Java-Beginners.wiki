@@ -3,11 +3,11 @@ _**Q#:1 What is class in java?**
 ==>  "A class is a group of objects that has common properties. It is a template or blueprint from which                objects are created".
    A class in java can contain:
 
-*  data member
-*  method
-*  constructor
-*  block
-*  class and interface
+*  **data member**
+***  method**
+***  constructor**
+***  block**
+***  class and interface**
 
     Syntax to declare a class:
 
@@ -52,15 +52,15 @@ There is only one way to define class in java using class keyword.
 Example:
 ==>In this example, we have created a Student class that have two data members id and name. We are creating the object of the Student class by new keyword and printing the objects value.
 
-class Student{  
- int id;   //data member (also instance variable)  
- String name;    //data member(also instance variable)  
+c**lass Student{  **
+ **int id;   //data member (also instance variable)  **
+ **String name;    //data member(also instance variable)  **
   
- public static void main(String args[]){  
-  Student s =new Student();     //creating an object of Student  
-  System.out.println(s.id);  
-  System.out.println(s.name);  
- }  
+ **public static void main(String args[]){  **
+  **Student s =new Student();     //creating an object of Student  **
+  **System.out.println(s.id);  **
+  **System.out.println(s.name);  **
+ **}  **
 }
 _**Q#:4   What is primitive data type in java?_**
 ==>"The Java programming language is statically-typed, which means that all variables must first be declared before they can be used" .
@@ -106,9 +106,9 @@ Class types, Object types and Reference types all mean exact same; an object of 
 
 The reference types are:
 
-* class types
-* interface types
-* array types
+* **class types**
+*** interface types**
+*** array types**
 
 
 **Q#:6 Different between primitive and Non primitive Data type in java?**
