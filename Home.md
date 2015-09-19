@@ -1,4 +1,5 @@
-_**Q#:1 What is class in java?**_**
+_Q#:1 What is class in java?
+
 ==>  "A class is a group of objects that has common properties. It is a template or blueprint from which                objects are created".
    A class in java can contain:
 
@@ -15,7 +16,7 @@ _**Q#:1 What is class in java?**_**
          method;  
 }  
 
-Q#:1 What is Object in java?
+_Q#:1 What is Object in java?
 
 "An entity that has state and behavior is known as an object e.g. chair, bike, marker, pen, table, car etc. It can be physical or logical (tengible and intengible). The example of integible object is banking system".
 
@@ -28,7 +29,7 @@ identity:  Object identity is typically implemented via a unique ID. The value o
 For Example: Pen is an object. Its name is Reynolds, color is white etc. known as its state. It is used to write, so writing is its behavior.
 Object is an instance of a class. Class is a template or blueprint from which objects are created. So object is the instance(result) of a class.
 
-Q#:3 Different Between Object and class in java?
+_Q#:3 Different Between Object and class in java?_
 
 Different Between Object and class:
 1)	Object is an instance of a class., however	
@@ -61,7 +62,7 @@ class Student{
   System.out.println(s.name);  
  }  
 }
-Q#:4   What is primitive data type in java?
+_Q#:4   What is primitive data type in java?_
 ==>"The Java programming language is statically-typed, which means that all variables must first be declared before they can be used" .
 int gear = 1;
 
@@ -80,24 +81,24 @@ int		4 byte
 long		8 byte
 float		4 byte
 double		8 byte
-Byte: The byte data type is an 8-bit signed two's complement integer. It has a minimum value of -128 and a maximum value of 127 (inclusive). The byte data type can be useful for saving memory in large arrays, where the memory savings actually matters. 
+**Byte**: The byte data type is an 8-bit signed two's complement integer. It has a minimum value of -128 and a maximum value of 127 (inclusive). The byte data type can be useful for saving memory in large arrays, where the memory savings actually matters. 
 
-Short: The short data type is a 16-bit signed two's complement integer. It has a minimum value of -32,768 and a maximum value of 32,767 (inclusive).
+**Short**: The short data type is a 16-bit signed two's complement integer. It has a minimum value of -32,768 and a maximum value of 32,767 (inclusive).
 
-Int: By default, the int data type is a 32-bit signed two's complement integer, which has a minimum value of -231 and a maximum value of 231-1. In Java SE 8 and later, you can use the int data type to represent an unsigned 32-bit integer, which has a minimum value of 0 and a maximum value of 232-1. Use the Integer class to use int data type as an unsigned integer. 
+**Int**: By default, the int data type is a 32-bit signed two's complement integer, which has a minimum value of -231 and a maximum value of 231-1. In Java SE 8 and later, you can use the int data type to represent an unsigned 32-bit integer, which has a minimum value of 0 and a maximum value of 232-1. Use the Integer class to use int data type as an unsigned integer. 
 
-Long: The long data type is a 64-bit two's complement integer. The signed long has a minimum value of -263 and a maximum value of 263-1. In Java SE 8 and later, you can use the long data type to represent an unsigned 64-bit long, which has a minimum value of 0 and a maximum value of 264-1. 
+**Long**: The long data type is a 64-bit two's complement integer. The signed long has a minimum value of -263 and a maximum value of 263-1. In Java SE 8 and later, you can use the long data type to represent an unsigned 64-bit long, which has a minimum value of 0 and a maximum value of 264-1. 
 
-Float: The float data type is a single-precision 32-bit IEEE 754 floating point. Its range of values is beyond the scope of this discussion, but is specified in the Floating-Point Types, Formats, and Values section of the Java Language Specification. As with the recommendations for byte and short, use a float (instead of double) if you need to save memory in large arrays of floating point numbers.
+**Float**: The float data type is a single-precision 32-bit IEEE 754 floating point. Its range of values is beyond the scope of this discussion, but is specified in the Floating-Point Types, Formats, and Values section of the Java Language Specification. As with the recommendations for byte and short, use a float (instead of double) if you need to save memory in large arrays of floating point numbers.
 
-Double: The double data type is a double-precision 64-bit IEEE 754 floating point. Its range of values is beyond the scope of this discussion, but is specified in the Floating-Point Types, Formats, and Values section of the Java Language Specification. 
+**Double**:The double data type is a double-precision 64-bit IEEE 754 floating point. Its range of values is beyond the scope of this discussion, but is specified in the Floating-Point Types, Formats, and Values section of the Java Language Specification. 
 
 Boolean: The boolean data type has only two possible values: true and false. Use this data type for simple flags that track true/false conditions. 
 
 Char: The char data type is a single 16-bit Unicode character. It has a minimum value of '\u0000' (or 0) and a maximum value of '\uffff' (or 65,535 inclusive).
 
 
-Q#:5What is Non primitive Data type in java?
+**Q#:5What is Non primitive Data type in java?**
 
 ==>Non-primitive data types are not defined by the programming language, but are instead created by the programmer. They are sometimes called "reference variables," or "object references," since they reference a memory location, which stores the data. In the Java programming language, non-primitive data types are simply called "objects" because they are created, rather than predefined. While an object may contain any type of data, the information referenced by the object may still be stored as a primitive data type.
 Non primitive data types are any instantiable class as well as arrays. 
@@ -110,7 +111,7 @@ The reference types are:
 * array types
 
 
-Q#:6 Different between primitive and Non primitive Data type in java?
+**Q#:6 Different between primitive and Non primitive Data type in java?**
 
 ==>1)Primitive types or basic types: byte, short, int, long, float, double, char, boolean
 These are defined by the language utility and memory gets allocated for variables of these basic types at the time of their declaration itself.
