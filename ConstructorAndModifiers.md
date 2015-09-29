@@ -41,6 +41,7 @@ The synchronized and volatile modifiers,which areused for threads.
 **Q#2 What is Constructor in java?**
 
 It is a special type of method that is used to intialize the object. java constructor is invoked at the time of object creation. It construct the values i.e. provides data for the object that is why it is known as constructor.
+
  ** Rules for creating java constructor:**
 
 Constructer name must be same as its class name.
