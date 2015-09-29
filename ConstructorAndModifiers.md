@@ -71,7 +71,7 @@ Rectangle (int len,int wid){
 
 length=len; width=wid;
 
-}
+     }
 
 } class RectangleDemo{
 
@@ -81,8 +81,9 @@ public static void main(string [] args)
 
 System.out.println(Length of Rectangle1:"+r1.length); System.out.println("Width of Rectangle1:"+r1.width);
 
-}
+     }
 
 }
+
 
                            <==================================================>
