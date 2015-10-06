@@ -98,3 +98,36 @@ abstract class Abstractjava{
    abstract public void anotherMethod();
 
 }
+
+
+
+**Another Example**
+
+abstract class bike{
+
+abstract void learning();
+
+}
+
+class  student{
+
+
+
+void student(){system.out.println("Good luck for study");}
+
+
+public static void main(string args[]{
+
+
+student obj=newstudent();
+
+
+obj.learning();
+
+
+
+}
+
+}
+
+                              <================================================>
