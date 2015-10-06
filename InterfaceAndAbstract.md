@@ -26,9 +26,13 @@ However, an interface is different from a class in several ways, including:
 * An interface is not extended by a class; it is implemented by a class
 
 * An interface can extend multiple interfaces.
+
 **EXAMPLE**
 
+
+
 /* File name : student.java */
+
 interface student {
 
    public void Reading();
@@ -62,8 +66,11 @@ public class studentIUB implements Animal{
       m.learning();
       m.writing();
    }
+
 } 
+
 Q#2 **What is abstract  in java?**
+
 
 Abstract classes are classes that contain one or more abstract methods. An abstract method is a method that is declared, but contains no implementation.A class that is declared using “abstract” keyword is known as abstract class
 
