@@ -36,7 +36,9 @@ However, an interface is different from a class in several ways, including:
 interface student {
 
    public void Reading();
+
    public void  writing();
+
 }
 
 
@@ -52,19 +54,30 @@ A class uses the  **implements **  keyword to implement an interface. The implem
 
 
 /* File name : student.java */
+
 public class studentIUB implements Animal{
 
+
    public void learning(){
+
       System.out.println("Best of luck students");
+
    }
 
+
    public void writing(){
+
       System.out.println("Good writing in the class");
 
+
    public static void main(String args[]){
+
       studentIUB m = newstudentIUB();
+
       m.learning();
+
       m.writing();
+
    }
 
 } 
@@ -75,9 +88,13 @@ Q#2 **What is abstract  in java?**
 Abstract classes are classes that contain one or more abstract methods. An abstract method is a method that is declared, but contains no implementation.A class that is declared using “abstract” keyword is known as abstract class
 
 abstract class Abstractjava{
+
   
    public void myMethod(){
+
      
    }
+
    abstract public void anotherMethod();
+
 }
