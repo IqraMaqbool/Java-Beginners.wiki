@@ -66,7 +66,8 @@ This method determine the length of the string. It returns count of total number
 **String trim()**
 
 Returns a copy of the string, with leading and trailing whitespace omitted.
-Q#2
+
+Q#2 Difference between Mutable and immuatable in java?
 
 **Mutable Objects: ** 
 
