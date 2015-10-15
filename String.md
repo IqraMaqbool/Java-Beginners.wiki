@@ -69,7 +69,7 @@ Returns a copy of the string, with leading and trailing whitespace omitted.
 
 Q#2 Difference between Mutable and immuatable in java?
 
-**Mutable Objects: ** 
+**Mutable Objects:**
 
 When you have a reference to an instance of an object, the contents of that instance can be altered.
 Mutable classes like StringBuffer or your own custom class where it doesn't have above all qualities. when your object state is changed your hashcode is changed. This means any thread can change your object state and thus resulting in inconsistency.
