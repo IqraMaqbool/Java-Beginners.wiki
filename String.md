@@ -8,10 +8,15 @@ The Java platform provides the String class to create and manipulate strings.
 public class StringDemo{
 
    public static void main(String args[]){
+
       char[] helloArray = { 'h', 'e', 'l', 'l', 'o', '.'};
-      String helloString = new String(helloArray);  
+
+      String helloString = new String(helloArray); 
+ 
       System.out.println( helloString );
+
    }
+
 }
 
 
@@ -61,3 +66,19 @@ This method determine the length of the string. It returns count of total number
 **String trim()**
 
 Returns a copy of the string, with leading and trailing whitespace omitted.
+Q#2
+
+**Mutable Objects: ** 
+
+When you have a reference to an instance of an object, the contents of that instance can be altered.
+Mutable classes like StringBuffer or your own custom class where it doesn't have above all qualities. when your object state is changed your hashcode is changed. This means any thread can change your object state and thus resulting in inconsistency.
+
+
+**Immutable Objects:** 
+
+unchanging over time or unable to be changed.
+ When you have a reference to an instance of an object, the contents of that instance cannot be altered.
+String, Integer or any other wrapper classes are immutable - meaning the object state is not changed and hashcode remains same. You can also create your own immutable class.
+
+
+                                  <===============================>
