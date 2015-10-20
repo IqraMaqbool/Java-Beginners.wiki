@@ -44,3 +44,11 @@ Abstraction is something we do every day e.g Looking at an object, we see those 
 Computer scientists use abstraction to understand and solve problems and communicate their solutions with the computer in some particular computer language.
 
 This allows you to reduce a complex operation into a generalization that retains the base characteristics of the operation. For example, an abstract interface can be a well-known definition that supports data access operations using simple methods such as Get and Update.
+
+
+**Encapsulation **
+
+The whole idea behind encapsulation is to hide the implementation details from users. If a data member is private it means it can only be accessed within the same class. No outside class can access private data member (variable) of other class. However if we setup public getter and setter methods to update (for e.g. void setSSN(int ssn))and read (for e.g.  int getSSN()) the private data fields then the outside class can access those private data fields via public methods. This way data can only be accessed by public methods thus making the private fields and their implementation hidden for outside classes. That’s why encapsulation is known as data hiding.
+
+
+                                   <==================================>
